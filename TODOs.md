@@ -15,6 +15,5 @@
   * for stars: 
     * examine/plot profile likelihoods for individual (u_ra, u_dec) and five brightnesses (using tractor model images + poisson likelihood)
     * implement/re-purpose code for non-dimension changing MCMC for these parameters.  
-      * assess validity (guided by profile likelihood)
+      * assess validity (guided by profile likelihood and ground truth parameters)
       * run chain diagnostics
-
