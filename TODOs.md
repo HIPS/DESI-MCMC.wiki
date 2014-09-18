@@ -10,6 +10,11 @@
 9/16/14 Update: 
 * Compute and save a handful of images, including pixel _counts_ and metadata (image geometry variables).  Verify that the counts correspond to the ones that enter into the likelihood. (Albert)
 * Generate synthetic data from the latest graphical model (in Dropbox/rnd.astro/celeste/celeste_2014-09-08.pdf) and visualize.  Figure out which parts are handled by tractor and which need to be implemented. (Andy)
-  * First just generate stars
+  * First just generate stars (using tractor model images + poisson noise) 
 * Compute likelihood function over u, t, b, $\theta$.  (Andy)
-  * First just conditioned on stars 
+  * for stars: 
+    * examine/plot profile likelihoods for individual (u_ra, u_dec) and five brightnesses (using tractor model images + poisson likelihood)
+    * implement/re-purpose code for non-dimension changing MCMC for these parameters.  
+      * assess validity (guided by profile likelihood)
+      * run chain diagnostics
+
