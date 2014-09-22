@@ -6,3 +6,8 @@ Implementation Questions:
 * What inference experiments have been conducted so far? 
 * How are chains mixing?  Any simple ESS or R hat on the sampler? 
 * How successful are birth/death and merge/split moves?   have been achieved yet? 
+
+Astro Details: 
+* How are pixel space coordinates converted to equatorial coordinates precisely. 
+  * The reference points are laid out in the FITS file headers (CRPIX*, CRVAL*, CD*_*), but which direction does that matrix, CD take you?  According to this: http://stsdas.stsci.edu/documents/SUG/UG_21.html#6, it takes you from pixel coordinates to equatorial coordinates. 
+* What units are the equatorial coordinates in?  
