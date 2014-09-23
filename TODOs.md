@@ -16,3 +16,8 @@
     * implement/re-purpose code for non-dimension changing MCMC for these parameters.  
       * assess validity (guided by profile likelihood and ground truth parameters)
       * run chain diagnostics
+
+9/23/14 Update: 
+* Slice sample brightness + locations for fixed-num-source stamps (Albert)
+* Incorporate temperature function into likelihood (Andy)
+* Validate samplers on synthetic data (ground truth params) (Andy + Albert)
