@@ -22,3 +22,4 @@
 * Incorporate temperature function into likelihood (Andy)
 * Validate samplers on synthetic data (ground truth params) (Andy + Albert)
   * Examine ESS, Autocorr, R Hat (Andy)
+* Optimize Gaussian Mixture Model computation
