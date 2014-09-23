@@ -21,3 +21,4 @@
 * Slice sample brightness + locations for fixed-num-source stamps (Albert)
 * Incorporate temperature function into likelihood (Andy)
 * Validate samplers on synthetic data (ground truth params) (Andy + Albert)
+  * Examine ESS, Autocorr, R Hat (Andy)
