@@ -11,3 +11,5 @@ Astro Details:
 * How are pixel space coordinates converted to equatorial coordinates precisely. 
   * The reference points are laid out in the FITS file headers (CRPIX*, CRVAL*, CD*_*), but which direction does that matrix, CD take you?  According to this: http://stsdas.stsci.edu/documents/SUG/UG_21.html#6, it takes you from pixel coordinates to equatorial coordinates. 
 * What units are the equatorial coordinates in?  
+* What FITS params correspond to Kappa_n ("constant that scales nanomaggies"), and eta_n ("level of background noise").  I'm guessing eta_n is SKY and kappa_n is CALIB (or gain??)
+
