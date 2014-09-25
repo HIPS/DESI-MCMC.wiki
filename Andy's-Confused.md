@@ -13,3 +13,4 @@ Astro Details:
 * What units are the equatorial coordinates in?  
 * What FITS params correspond to Kappa_n ("constant that scales nanomaggies"), and eta_n ("level of background noise").  I'm guessing eta_n is SKY and kappa_n is CALIB (or gain??)
 
+* It looks like the point spread function is backwards in Fits_File_Details.ipynb (very consistent across multiple bands - will check across more sources).  WHY!?   
