@@ -1,4 +1,3 @@
-
 * **[Luminosity](http://en.wikipedia.org/wiki/Luminosity)** 
   * Unit: Joules/Second (or Watts)
   * Amount of energy released by a star per unit time.  Often expressed in units of the sun, which has luminosity 3.846×1e26 J/S.  
