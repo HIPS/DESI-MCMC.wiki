@@ -18,6 +18,6 @@
 
   T_effective = 2.9e-3 / lambda_max (Kelvin)
 
-  Where 2.9e-3 is a constant (meters * kelvin), and lambda_max is the maximizing value of that star's spectral density.  For example, our sun's spectrum peaks at around lambda_max = 500 nanometers (green).  We can get a rough estimate of it's effective temperature as T_eff = 2.9e-3 / 500e-9 = 5795.5 Kelvin (actually 5778, so pretty close).  
+  Where 2.9e-3 is a constant (meters * kelvin), and lambda_max is the maximizing value of that star's spectral density (in meters).  For example, our sun's spectrum peaks at around lambda_max = 500 nanometers (green).  We can get a rough estimate of it's effective temperature as T_eff = 2.9e-3 / 500e-9 = 5795.5 Kelvin (actually 5778, so pretty close).  
 
 
