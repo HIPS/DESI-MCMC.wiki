@@ -11,3 +11,13 @@
   * Can be inferred by: 
     * Size and effective temperature: 
     * Brightness and distance: 
+
+* **[Spectrum](http://cas.sdss.org/dr6/en/proj/basic/spectraltypes/stellarspectra.asp)**
+  * The stars in the SDSS catalog will come with a [graph of its spectrum](http://cas.sdss.org/dr6/en/tools/quicklook/quickobj.asp?plate=280&mjd=51612&fiber=202).  
+  * Roughly, for an ideal black body, we can get a ballpark for it's temperature by using [Wien's Approximation](http://en.wikipedia.org/wiki/Wien_approximation), which states
+
+  T_effective = 2.9e-3 / lambda_max (Kelvin)
+
+  Where 2.9e-3 is a constant (meters * kelvin), and lambda_max is the maximizing value of that star's spectral density.  For example, our sun's spectrum peaks at around lambda_max = 500 nanometers (green).  We can get a rough estimate of it's effective temperature as T_eff = 2.9e-3 / 500e-9 = 5795.5 Kelvin (actually 5778, so pretty close).  
+
+
