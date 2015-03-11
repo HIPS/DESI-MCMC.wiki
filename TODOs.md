@@ -1,3 +1,33 @@
+3/11/15 Update (meeting w/ Albert): 
+Toward finishing the Celeste model and scaling it up, we have three types of tasks
+* Model (generating model images from)
+  * Galaxy implementation w/ Dustin's model (**Andy**)
+  * Quasar from pixels w/ ICML QSO model (**Andy**)
+  * Switching between types (Gal, Star, QSO) 
+  * Gal, Star, QSO Priors (structured prior - nonparametric mixtures) 
+
+* Inference: 
+  * Sample source types (a_s = {Gal, Star, QSO})
+  * Sample photon origins, and conditioned on: 
+    * Galaxy (sample transformation, size, etc)
+    * QSO (sample basis weights and z)
+    * Star (sample temperature, lum/dist) 
+      * Need to adopt something more than univariate slice sampling (HMC/Tempering)
+  * Implement adaptive patches (for a 2 MPX image, we only need to draw a line around each source)
+  * Parallelization?  
+    * Where can this be parallelized?  What is the best way to do
+  * Reversible Jump (For now, we might just stick with a good initialization and worry about this later)
+
+* Evaluation/Data Munging 
+  * Collect Gal, Star, QSO patches for early testing and classification 
+  * Optimize code for NERSC
+  * Do Stripe 82 test (re-create Jeff's paper)
+  * Hubble Truth Table test (3 million objects w/ information uncorrupted by the atmosphere - David mentioned this in a meeting)
+  * Generate a catalog from scratch from a 2 MPX image
+    * estimate how much time the entire catalog will go through all SDSS images
+
+
+
 10/7/14 Update: 
 * Robust regression fit for spectrum curves.  Examine structure in residuals.  (Andy)
   * Think about clustering models for types of stars based on spectrum (toward an informative prior that helps identify luminosity and distance). 
